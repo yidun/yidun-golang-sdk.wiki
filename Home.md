@@ -62,6 +62,3 @@
   clientProfile.SetMaxRetryCount(10)
   crawlerSubmitClient := crawler.NewCrawlerClient(clientProfile)
   ```
-
-#### 5. 详细文档
-- [wiki链接](https://github.com/yidun/yidun-golang-sdk/wiki)
